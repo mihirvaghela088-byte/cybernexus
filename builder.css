@@ -1,0 +1,48 @@
+
+/* TEMPLATE DESIGNS */
+
+#preview {
+    transition: 0.3s ease;
+}
+
+/* Minimal */
+#preview.minimal {
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #ddd;
+}
+
+#preview.minimal h1,
+#preview.minimal h3,
+#preview.minimal p {
+    color: #111827;
+}
+
+/* Cyber */
+#preview.cyber {
+    background: #050b18;
+    border: 1px solid #00ffcc;
+    box-shadow: 0 0 15px #00ffcc33;
+}
+
+/* Professional */
+#preview.professional {
+    background: #f3f4f6;
+    border-left: 6px solid #2563eb;
+}
+
+#preview.professional h1,
+#preview.professional h3 {
+    color: #2563eb;
+}
+
+#preview.professional p {
+    color: #374151;
+}
+
+/* Creative */
+#preview.creative {
+    background: linear-gradient(135deg, #312e81, #701a75);
+    border: 2px solid #c084fc;
+    border-radius: 25px;
+}
