@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Builder | CYBERNEXUS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="builder.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">CYBER<span>NEXUS</span></a>
+        <a href="index.html#templates" class="nav-cta">Back to Templates</a>
+    </header>
+
+    <main class="section">
+        <div class="section-heading">
+            <span class="tagline">CREATE YOUR IDENTITY</span>
+            <h2>Build Your <span>Portfolio</span></h2>
+            <p>Enter your details and create your personal portfolio.</p>
+        </div>
+
+        <div class="template-grid">
+            <form id="portfolioForm" class="template-card">
+                <h2>Your Details</h2>
+
+<label>Select Portfolio Template</label>
+<select id="templateSelect">
+    <option value="minimal">Minimal</option>
+    <option value="cyber">Cyber</option>
+    <option value="professional">Professional</option>
+    <option value="creative">Creative</option>
+</select>
+
+
+                <label>Full Name</label>
+                <input id="name" type="text" placeholder="Your name" required>
+
+                <label>Professional Title</label>
+                <input id="job" type="text" placeholder="Web Developer" required>
+
+                <label>About You</label>
+                <textarea id="about" placeholder="Write about yourself..." required></textarea>
+
+                <label>Your Skills</label>
+                <input id="skills" type="text" placeholder="HTML, CSS, JavaScript">
+
+                <label>Projects</label>
+                <textarea id="projects" placeholder="Describe your projects"></textarea>
+
+                <label>GitHub Profile</label>
+                <input id="github" type="url" placeholder="https://github.com/username">
+
+                <button class="primary-btn" type="submit">
+                    Generate Preview
+                </button>
+            </form>
+
+            <div class="template-card" id="preview">
+                <h2>Live Preview</h2>
+                <h1 id="previewName">Your Name</h1>
+                <h3 id="previewJob">Your Professional Title</h3>
+                <p id="previewAbout">Your introduction will appear here.</p>
+                <h3>Skills</h3>
+                <p id="previewSkills">Your skills</p>
+                <h3>Projects</h3>
+                <p id="previewProjects">Your projects</p>
+                <a id="previewGithub" href="#" target="_blank">GitHub Profile</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="builder.js"></script>
+</body>
+</html>

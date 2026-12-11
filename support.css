@@ -1,0 +1,84 @@
+
+/* CYBERNEXUS SUPPORT CENTER */
+
+.support-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    align-items: start;
+}
+
+.support-grid .template-card {
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.support-grid h2 {
+    color: #00ffcc;
+    margin-bottom: 22px;
+}
+
+.support-grid a {
+    display: block;
+    color: #00ffcc;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 22px;
+}
+
+.support-grid a:hover {
+    color: white;
+}
+
+.support-grid p {
+    color: #9ca3af;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+.support-grid label {
+    display: block;
+    color: #e5e7eb;
+    margin: 16px 0 8px;
+}
+
+.support-grid input,
+.support-grid textarea,
+.support-grid select {
+    width: 100%;
+    padding: 13px;
+    background: #111827;
+    color: white;
+    border: 1px solid #374151;
+    border-radius: 7px;
+    font: inherit;
+    outline: none;
+}
+
+.support-grid textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.support-grid input:focus,
+.support-grid textarea:focus,
+.support-grid select:focus {
+    border-color: #00ffcc;
+}
+
+.support-grid button {
+    margin-top: 20px;
+    width: 100%;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+}

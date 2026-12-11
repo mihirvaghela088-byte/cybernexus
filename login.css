@@ -1,0 +1,184 @@
+
+/* LOGIN PAGE */
+
+.auth-page {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #111827;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.auth-card h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.auth-card h1 span {
+    color: #00ffcc;
+}
+
+.auth-card > p {
+    color: #9ca3af;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-card label {
+    color: white;
+    margin: 12px 0 8px;
+}
+
+.auth-card input {
+    padding: 13px;
+    border: 1px solid #4b5563;
+    border-radius: 8px;
+    background: #111827;
+    color: white;
+    outline: none;
+}
+
+.auth-card input:focus {
+    border-color: #00ffcc;
+}
+
+.login-submit {
+    margin-top: 25px;
+    padding: 14px;
+    background: #00ffcc;
+    color: #111827;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-submit:hover {
+    background: #00d6aa;
+}
+
+.auth-switch {
+    margin-top: 25px;
+    color: #9ca3af;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #00ffcc;
+    text-decoration: none;
+    font-weight: bold;
+}
+.celebration-screen {
+    text-align: center;
+    width: 100%;
+    padding: 50px 15px;
+    animation: celebrationAppear 0.8s ease;
+}
+
+.celebration-screen h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: #00f7ff;
+    text-shadow: 0 0 20px #00f7ff;
+    margin: 25px 0;
+}
+
+.celebration-screen h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.celebration-screen p {
+    color: #aaa;
+    font-size: 18px;
+}
+
+.party-left,
+.party-right {
+    font-size: 45px;
+    margin: 20px;
+    animation: partyBounce 1s infinite alternate;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    color: #001018;
+    background: #00f7ff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+@keyframes celebrationAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes partyBounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-15px);
+    }
+}
+/* PASSWORD FIELD WITH EYE BUTTON */
+
+.password-box {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.eye-btn {
+    position: absolute;
+    right: 10px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* FORGOT PASSWORD */
+
+.forgot-password {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.forgot-password a {
+    color: #00ffcc;
+    text-decoration: none;
+    font-size: 14px;
+}

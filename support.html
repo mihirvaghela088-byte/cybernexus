@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Center | CYBERNEXUS</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="support.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            CYBER<span>NEXUS</span>
+        </a>
+
+        <a href="index.html" class="nav-cta">
+            Back to Home
+        </a>
+    </header>
+
+    <main class="section">
+
+        <div class="section-heading">
+            <span class="tagline">WE ARE HERE TO HELP</span>
+            <h2>CYBERNEXUS <span>Support Center</span></h2>
+            <p>Need help? Tell us how we can assist you.</p>
+        </div>
+
+        <div class="support-grid">
+
+            <div class="template-card">
+                <h2>How can we help?</h2>
+
+                <a href="#complaint">Submit a Complaint</a>
+                <p>Share your issue with our support team.</p>
+
+                <a href="#complaint">Report a Bug</a>
+                <p>Tell us about a website problem.</p>
+
+                <a href="#complaint">Feature Request</a>
+                <p>Suggest something new for CYBERNEXUS.</p>
+
+<!-- EMAIL SUPPORT -->
+<div class="contact-card">
+    <h3>Email Support</h3>
+    <p>Send your complaints directly to us.</p>
+    <a href="mailto:mikusinh39@gmail.com">
+        Contact via Email
+    </a>
+</div>
+
+<!-- INSTAGRAM SUPPORT -->
+<div class="contact-card">
+    <h3>Instagram Support</h3>
+    <p>Connect with us through Instagram DM.</p>
+    <a href="https://www.instagram.com/cybermiku22/"
+       target="_blank">
+        Message on Instagram
+    </a>
+</div>
+
+            </div>
+
+            <form class="template-card" id="complaintForm">
+                <h2 id="complaint">Contact Support</h2>
+
+                <label>Your Name</label>
+                <input type="text" id="supportName"
+                    placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="supportEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Issue Type</label>
+                <select id="issueType" required>
+                    <option value="">Select an issue</option>
+                    <option>Complaint</option>
+                    <option>Bug Report</option>
+                    <option>Feature Request</option>
+                    <option>General Help</option>
+                </select>
+
+                <label>Message</label>
+                <textarea id="supportMessage"
+                    placeholder="Describe your issue..."
+                    required></textarea>
+
+                <button type="submit" class="primary-btn">
+                    Submit Request
+                </button>
+
+                <p id="supportStatus"></p>
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="support.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CYBERNEXUS</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">CYBER<span>NEXUS</span></a>
+        <a href="index.html">Home</a>
+    </header>
+
+    <main class="auth-page">
+
+        <div class="auth-card">
+
+            <h1>Welcome <span>Back</span></h1>
+            <p>Login to your CYBERNEXUS account.</p>
+
+            <form id="loginForm">
+
+                <!-- EMAIL -->
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <!-- PASSWORD -->
+                <label for="loginPassword">Password</label>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="eye-btn"
+                        onclick="togglePassword('loginPassword', this)">
+                        👁️
+                    </button>
+                </div>
+
+                <!-- FORGOT PASSWORD -->
+                <div class="forgot-password">
+                    <a href="forgot-password.html">Forgot Password?</a>
+                </div>
+
+                <!-- LOGIN BUTTON -->
+                <button type="submit" class="login-submit">
+                    Login
+                </button>
+
+            </form>
+
+            <!-- SIGN UP -->
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="signup.html">Create Account</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <script>
+
+    // SHOW / HIDE PASSWORD
+    function togglePassword(id, button) {
+        const password = document.getElementById(id);
+
+        if (password.type === "password") {
+            password.type = "text";
+            button.textContent = "🙈";
+        } else {
+            password.type = "password";
+            button.textContent = "👁️";
+        }
+    }
+
+    // LOGIN DEMO CELEBRATION
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        document.querySelector(".auth-page").innerHTML = `
+            <div class="celebration-screen">
+
+                <div class="party-left">🎉 🎊 🥳</div>
+
+                <h1>THANKS FOR<br>LOGGING IN!</h1>
+
+                <h2>WELCOME TO CYBERNEXUS</h2>
+
+                <p>Your journey starts here.</p>
+
+                <div class="party-right">🥳 🎊 🎉</div>
+
+                <a href="index.html" class="back-home">
+                    BACK TO HOME
+                </a>
+
+            </div>
+        `;
+
+    });
+
+    </script>
+
+</body>
+</html>

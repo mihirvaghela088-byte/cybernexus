@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1a;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0b1220;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #00ffcc;
+}
+
+.home-link {
+    color: #00ffcc;
+    text-decoration: none;
+}
+
+/* MAIN */
+.terms-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* HERO */
+.terms-hero {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.tagline {
+    color: #00ffcc;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.terms-hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.terms-hero h1 span {
+    color: #00ffcc;
+}
+
+.terms-hero p {
+    color: #aab4c5;
+}
+
+.terms-hero small {
+    display: block;
+    margin-top: 15px;
+    color: #718096;
+}
+
+/* CONTENT CARDS */
+.terms-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.terms-card {
+    background: #111b2e;
+    border: 1px solid #24334d;
+    border-radius: 12px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.terms-card:hover {
+    border-color: #00ffcc;
+    transform: translateY(-3px);
+}
+
+.terms-card h2 {
+    color: #00ffcc;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.terms-card p,
+.terms-card li {
+    color: #c3ccda;
+    font-size: 15px;
+}
+
+.terms-card ul {
+    padding-left: 22px;
+}
+
+.terms-card li {
+    margin-bottom: 8px;
+}
+
+.terms-card a {
+    color: #00ffcc;
+    text-decoration: none;
+}
+
+.terms-card a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #0b1220;
+    border-top: 1px solid #1e293b;
+}
+
+.footer p {
+    color: #8793a6;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #00ffcc;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .terms-container {
+        width: 92%;
+        padding: 40px 0;
+    }
+
+    .terms-hero h1 {
+        font-size: 30px;
+    }
+
+    .terms-card {
+        padding: 20px;
+    }
+
+    .terms-card h2 {
+        font-size: 18px;
+    }
+}
